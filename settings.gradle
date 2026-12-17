@@ -11,6 +11,7 @@ rootProject.name = "gradle-war-deployer"
 
 include "overlays:account-manager"
 include "overlays:collabsoft"
+include "overlays:continuite-api"
 include "overlays:esidoc-api"
 include "overlays:esidoc-ws"
 //include "overlays:esup-filemanager"

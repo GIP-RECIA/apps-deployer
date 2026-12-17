@@ -220,6 +220,9 @@
           <Context path="/pronote-api" docBase="${server.webapps}/pronote-api" reloadable="false" crossContext="true">
               <Parameter name="spring.config.additional-location" value="${PROJECT_HOME}/pronote-api/"/>
           </Context>
+          <Context path="/continuite-api" docBase="${server.webapps}/continuite-api" reloadable="false" crossContext="true">
+              <Parameter name="spring.config.additional-location" value="${PROJECT_HOME}/continuite-api/"/>
+          </Context>
 
           <Context path="/manager" docBase="${server.home}/webapps/manager" reloadable="false" antiResourceLocking="false" privileged="true" useHttpOnly="true"/>
           <Context path="/probe" docBase="${server.webapps}/psi-probe" reloadable="false" antiResourceLocking="false" privileged="true" useHttpOnly="true"/>

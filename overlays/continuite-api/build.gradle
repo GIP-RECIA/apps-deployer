@@ -1,0 +1,8 @@
+dependencies {
+    overlay "fr.recia.continuite:continuite-1d-2d-api:${continuiteAPIVersion}@war"
+}
+
+war {
+    archiveFileName = "continuite-api.war"
+    classpath = classpath.files
+}
